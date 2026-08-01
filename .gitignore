@@ -1,0 +1,31 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvsca
+*.njsproj
+*.sln
+*.sw?
+
+# Raw uncompressed video files (over GitHub 100MB limit)
+playing game stone paper sizzer for food.mp4
+video note.mp4
+video note_compressed.mp4
+playing game stone paper sizzer for food_compressed.mp4
+

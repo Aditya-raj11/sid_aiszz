@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "sidd-aiswarya-1st-anniversary",
+  "cleanUrls": true,
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist"
+}
