@@ -17,6 +17,7 @@ export default function FlipBook({
   const [doubleClickSecret, setDoubleClickSecret] = useState(false);
   const totalSheets = 9;
   const fullVideoSrc = import.meta.env.VITE_FULL_VIDEO_URL || 'food_game.mp4';
+  const videoNoteSrc = import.meta.env.VITE_VIDEO_NOTE_URL || 'video_note.mp4';
 
   const handleNext = () => {
     if (currentSheet < totalSheets) {
@@ -544,7 +545,7 @@ export default function FlipBook({
                   </div>
                   <div className="video-container" style={{ borderRadius: '10px', overflow: 'hidden' }}>
                     <video controls style={{ width: '100%', maxHeight: '180px', borderRadius: '8px' }}>
-                      <source src="video_note.mp4" type="video/mp4" />
+                      <source src={videoNoteSrc} type="video/mp4" />
                       Your browser does not support video tag.
                     </video>
                   </div>
